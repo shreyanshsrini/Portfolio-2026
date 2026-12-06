@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shreyansh Srinivasan — Supply Chain, Logistics & Freight Risk</title>
+<title>Shreyansh Srinivasan — Supply Chain & Logistics Analyst</title>
+<meta name="description" content="Shreyansh Srinivasan — Supply Chain & Logistics Analyst. Freight operations, carrier fraud prevention, Power BI, SQL, SAP S/4HANA. PMP. MS Digital Supply Chain Management, Cal Poly Pomona.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -37,9 +38,9 @@
   }
   ::selection{background:var(--orange);color:var(--asphalt);}
   h1,h2,h3,h4{font-family:'Oswald',sans-serif;letter-spacing:0.01em;font-weight:600;}
-  .mono{font-family:'IBM Plex Mono',monospace;}
   .wrap{max-width:1080px;margin:0 auto;padding:0 32px;}
   a{color:inherit;}
+  @media(max-width:600px){.wrap{padding:0 20px;}}
 
   /* ---------- NAV ---------- */
   header.nav{
@@ -53,75 +54,115 @@
     display:flex;align-items:center;justify-content:space-between;
   }
   .brand{
-    display:flex;align-items:center;gap:10px;
+    display:flex;align-items:center;gap:10px;text-decoration:none;
     font-family:'Oswald',sans-serif;font-weight:600;font-size:15px;letter-spacing:0.06em;text-transform:uppercase;
   }
   .brand-mark{
     width:30px;height:30px;border:2px solid var(--orange);
     display:flex;align-items:center;justify-content:center;
     font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:var(--orange);
-    transform:rotate(0deg);
   }
-  nav.links{display:flex;gap:28px;font-size:13px;letter-spacing:0.05em;text-transform:uppercase;font-family:'IBM Plex Mono',monospace;}
+  nav.links{display:flex;gap:26px;font-size:12.5px;letter-spacing:0.05em;text-transform:uppercase;font-family:'IBM Plex Mono',monospace;}
   nav.links a{color:var(--cream-dim);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:3px;transition:color .15s,border-color .15s;}
   nav.links a:hover{color:var(--orange);border-color:var(--orange);}
-  @media(max-width:720px){nav.links{display:none;}}
+  @media(max-width:860px){nav.links{display:none;}}
 
-  /* ---------- HERO / MANIFEST ---------- */
-  .hero{padding:64px 0 40px;position:relative;}
+  /* ---------- HERO ---------- */
+  .hero{padding:64px 0 40px;}
   .manifest-tag{
-    display:inline-flex;align-items:center;gap:8px;
+    display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;
     font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.08em;
     color:var(--orange);border:1px solid var(--orange-dim);padding:5px 12px;
     text-transform:uppercase;margin-bottom:28px;
   }
-  .manifest-tag .dot{width:6px;height:6px;background:var(--orange);border-radius:50%;display:inline-block;}
+  .manifest-tag .dot{width:6px;height:6px;background:var(--orange);border-radius:50%;display:inline-block;animation:blink 1.6s infinite;}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
   .hero h1{
     font-size:clamp(40px,7vw,74px);
-    line-height:0.98;text-transform:uppercase;color:var(--cream);margin-bottom:14px;
+    line-height:0.98;text-transform:uppercase;color:var(--cream);margin-bottom:16px;
   }
   .hero h1 span{color:var(--orange);}
   .hero .role{
-    font-family:'IBM Plex Mono',monospace;font-size:15px;color:var(--cream-dim);
-    letter-spacing:0.04em;margin-bottom:28px;text-transform:uppercase;
+    font-family:'IBM Plex Mono',monospace;font-size:14.5px;color:var(--cream-dim);
+    letter-spacing:0.04em;margin-bottom:28px;text-transform:uppercase;line-height:1.7;
   }
-  .hero p.lede{max-width:640px;font-size:17px;color:#d8d2c4;margin-bottom:36px;}
+  .hero .role b{color:var(--cream);font-weight:500;}
+  .hero p.lede{max-width:660px;font-size:17px;color:#d8d2c4;margin-bottom:24px;}
+  .open-to{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:36px;}
+  .open-to .ot-label{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--steel);text-transform:uppercase;letter-spacing:0.1em;margin-right:4px;}
+  .open-to .chip{font-size:12.5px;padding:4px 10px;border:1px solid var(--hair);color:var(--cream);background:var(--asphalt-2);}
 
   .contact-strip{
-    display:flex;flex-wrap:wrap;gap:0;
+    display:flex;flex-wrap:wrap;
     border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);
   }
-  .contact-strip .cell{
-    flex:1 1 200px;padding:14px 18px;border-right:1px solid var(--hair);
-  }
-  .contact-strip .cell:last-child{border-right:none;}
+  .contact-strip .cell{flex:1 1 200px;padding:14px 18px;border-right:1px solid var(--hair);}
+  .contact-strip .cell:last-child{border-right:none;flex:1.5 1 280px;}
   .contact-strip .label{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--steel);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:5px;}
-  .contact-strip .value{font-size:14px;color:var(--cream);word-break:break-word;}
+  .contact-strip .value{font-size:14px;color:var(--cream);word-break:break-word;display:block;}
   .contact-strip a.value{text-decoration:none;}
   .contact-strip a.value:hover{color:var(--orange);}
+  @media(max-width:600px){.contact-strip .cell{border-right:none;border-bottom:1px solid var(--hair);}.contact-strip .cell:last-child{border-bottom:none;}}
 
   /* ---------- ROUTE LINE (signature element) ---------- */
-  .route-section{padding:56px 0 64px;position:relative;overflow:hidden;}
-  .route-svg{width:100%;height:auto;display:block;}
+  .route-section{padding:56px 0 64px;}
+  .route-head{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--steel);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:34px;}
+  .route{position:relative;display:flex;justify-content:space-between;padding-top:4px;}
+  .route::before{
+    content:"";position:absolute;left:0;right:0;top:46px;height:2px;
+    background:repeating-linear-gradient(to right,#3a4250 0 10px,transparent 10px 20px);
+  }
+  .route .fill{
+    position:absolute;left:0;top:45px;height:4px;width:0;background:var(--orange);
+    transition:width 1.8s ease;
+  }
+  .route.in .fill{width:100%;}
+  .stop{position:relative;flex:1;text-align:center;padding:0 4px;}
+  .stop .yr{font-family:'Oswald',sans-serif;font-size:14px;font-weight:600;color:var(--cream);height:28px;}
+  .stop .node{width:18px;height:18px;border-radius:50%;background:var(--asphalt);border:3px solid var(--orange);margin:0 auto;position:relative;z-index:2;}
+  .stop.hl .yr{color:var(--yellow);}
+  .stop.hl .node{border-color:var(--yellow);}
+  .stop.now .yr{color:var(--orange);}
+  .stop.now .node{background:var(--orange);box-shadow:0 0 0 6px rgba(255,106,43,0.18);}
+  .stop .what{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--cream);text-transform:uppercase;letter-spacing:0.03em;margin-top:14px;line-height:1.45;}
+  .stop .where{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--cream-dim);margin-top:3px;line-height:1.4;}
   .route-caption{
     font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--steel);
-    text-transform:uppercase;letter-spacing:0.08em;text-align:center;margin-top:10px;
+    text-transform:uppercase;letter-spacing:0.08em;text-align:center;margin-top:30px;
+  }
+  @media(max-width:760px){
+    .route{flex-direction:column;gap:22px;padding-left:34px;}
+    .route::before{left:8px;right:auto;top:6px;bottom:6px;width:2px;height:auto;background:repeating-linear-gradient(to bottom,#3a4250 0 10px,transparent 10px 20px);}
+    .route .fill{left:7px;top:6px;width:4px;height:0;transition:height 1.8s ease;}
+    .route.in .fill{width:4px;height:calc(100% - 12px);}
+    .stop{text-align:left;padding:0;}
+    .stop .yr{height:auto;}
+    .stop .node{position:absolute;left:-34px;top:4px;margin:0;}
+    .stop .what{margin-top:2px;}
+    .route-caption{text-align:left;}
   }
 
   /* ---------- IMPACT STRIP ---------- */
   .impact{background:var(--asphalt-2);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:44px 0;}
-  .impact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
+  .impact-grid{display:grid;grid-template-columns:repeat(4,1fr);}
   .impact-grid .stat{padding:0 24px;border-right:1px solid var(--hair);}
+  .impact-grid .stat:first-child{padding-left:0;}
   .impact-grid .stat:last-child{border-right:none;}
   .impact-grid .num{font-family:'Oswald',sans-serif;font-size:38px;color:var(--orange);font-weight:600;line-height:1;margin-bottom:8px;}
   .impact-grid .cap{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--cream-dim);text-transform:uppercase;letter-spacing:0.05em;}
-  @media(max-width:800px){.impact-grid{grid-template-columns:repeat(2,1fr);}.impact-grid .stat{border-bottom:1px solid var(--hair);padding-bottom:20px;margin-bottom:20px;}}
+  @media(max-width:800px){
+    .impact-grid{grid-template-columns:repeat(2,1fr);row-gap:24px;}
+    .impact-grid .stat{padding:0 16px;}
+    .impact-grid .stat:nth-child(2n){border-right:none;}
+    .impact-grid .stat:nth-child(2n+1){padding-left:0;}
+  }
 
   /* ---------- PAPER SECTIONS ---------- */
   .paper-section{background:var(--paper);color:var(--ink);}
+  .paper-section.alt{background:var(--paper-2);}
   .paper-section .wrap{padding-top:72px;padding-bottom:72px;}
   .section-head{
-    display:flex;align-items:baseline;gap:16px;margin-bottom:36px;
+    display:flex;align-items:baseline;gap:16px;margin-bottom:36px;flex-wrap:wrap;
     border-bottom:2px solid var(--ink);padding-bottom:14px;
   }
   .section-head .idx{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--orange-dim);}
@@ -132,107 +173,154 @@
   .about-body{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;}
   .about-body p{font-size:16px;color:#2c2820;}
   .about-body p+p{margin-top:16px;}
-  .stamp-card{
-    border:1.5px solid var(--ink);padding:18px 20px;background:var(--paper-2);
-  }
+  .stamp-card{border:1.5px solid var(--ink);padding:18px 20px;background:var(--paper-2);align-self:start;}
   .stamp-card .stamp-title{font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:var(--orange-dim);margin-bottom:10px;}
   .stamp-card ul{list-style:none;font-size:13.5px;}
-  .stamp-card li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--line-warm);}
+  .stamp-card li{display:flex;justify-content:space-between;gap:16px;padding:6px 0;border-bottom:1px dashed var(--line-warm);}
   .stamp-card li:last-child{border-bottom:none;}
-  .stamp-card li span:first-child{color:#5c5548;}
+  .stamp-card li span:first-child{color:#5c5548;white-space:nowrap;}
   .stamp-card li span:last-child{font-weight:600;text-align:right;}
   @media(max-width:800px){.about-body{grid-template-columns:1fr;}}
 
-  /* experience / log entries */
-  .log-entry{
-    display:grid;grid-template-columns:170px 1fr;gap:24px;
-    padding:24px 0;border-bottom:1px solid var(--line-warm);
-  }
-  .log-entry:first-child{padding-top:0;}
-  .log-entry:last-child{border-bottom:none;}
-  .log-date{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#5c5548;text-transform:uppercase;line-height:1.5;}
-  .log-role{font-size:19px;font-weight:600;font-family:'Oswald',sans-serif;color:var(--ink);text-transform:uppercase;margin-bottom:2px;}
-  .log-org{font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--orange-dim);margin-bottom:12px;text-transform:uppercase;letter-spacing:0.03em;}
-  .log-role-list{list-style:none;}
-  .log-role-list li{position:relative;padding-left:18px;margin-bottom:9px;font-size:14.5px;color:#2c2820;}
-  .log-role-list li::before{content:"—";position:absolute;left:0;color:var(--orange-dim);}
+  /* experience */
+  .co-block{padding-bottom:36px;margin-bottom:36px;border-bottom:1px solid var(--line-warm);}
+  .co-block:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0;}
+  .co-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .co-name{font-family:'Oswald',sans-serif;font-size:24px;font-weight:600;text-transform:uppercase;color:var(--ink);}
+  .co-tenure{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#5c5548;text-transform:uppercase;}
+  .co-ctx{font-size:14px;color:#4a4438;max-width:760px;margin-bottom:22px;}
+  .co-ctx .loc{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--orange-dim);text-transform:uppercase;display:block;margin-bottom:4px;letter-spacing:0.03em;}
 
-  /* investigation feature */
-  .case-file{
-    background:var(--ink);color:var(--cream);padding:44px 40px;
-    border:1px solid var(--ink);position:relative;
-  }
+  .ladder{position:relative;padding-left:30px;}
+  .ladder::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:repeating-linear-gradient(to bottom,var(--ink) 0 6px,transparent 6px 12px);}
+  .rung{position:relative;display:grid;grid-template-columns:150px 1fr;gap:24px;padding:18px 0;}
+  .rung+.rung{border-top:1px dashed var(--line-warm);}
+  .rung::before{content:"";position:absolute;left:-30px;top:24px;width:16px;height:16px;border-radius:50%;background:var(--paper-2);border:3px solid var(--orange-dim);}
+  .rung.top::before{background:var(--orange);border-color:var(--orange);}
+  .log-date{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#5c5548;text-transform:uppercase;line-height:1.5;padding-top:3px;}
+  .log-role{font-size:19px;font-weight:600;font-family:'Oswald',sans-serif;color:var(--ink);text-transform:uppercase;margin-bottom:10px;}
+  .log-role .promo{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--orange-dim);border:1px solid var(--orange-dim);padding:2px 6px;margin-left:8px;vertical-align:middle;letter-spacing:0.06em;}
+  .log-role-list{list-style:none;}
+  .log-role-list li{position:relative;padding-left:18px;margin-bottom:8px;font-size:14.5px;color:#2c2820;}
+  .log-role-list li::before{content:"—";position:absolute;left:0;color:var(--orange-dim);}
+  .simple-entry{display:grid;grid-template-columns:150px 1fr;gap:24px;}
+  .simple-entry .log-org{font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--orange-dim);margin-bottom:12px;text-transform:uppercase;letter-spacing:0.03em;}
+  @media(max-width:700px){.rung,.simple-entry{grid-template-columns:1fr;gap:6px;}}
+
+  /* research feature */
+  .case-file{background:var(--ink);color:var(--cream);padding:44px 40px;border:1px solid var(--ink);}
   .case-file .tag{
     font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--orange);
     border:1px solid var(--orange-dim);display:inline-block;padding:4px 10px;
-    text-transform:uppercase;letter-spacing:0.08em;margin-bottom:20px;
+    text-transform:uppercase;letter-spacing:0.08em;margin-bottom:20px;background:none;
   }
-  .case-file h3{font-size:26px;text-transform:uppercase;color:var(--cream);margin-bottom:16px;max-width:600px;}
-  .case-file p{font-size:15px;color:#cfc9bb;max-width:640px;margin-bottom:14px;}
-  .case-file .figure{font-family:'Oswald',sans-serif;font-size:56px;color:var(--orange);font-weight:600;line-height:1;display:inline-block;margin-right:14px;}
-  .case-figures{display:flex;gap:40px;margin-top:24px;flex-wrap:wrap;}
-  .case-figures .fg{}
-  .case-figures .fg .lab{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--cream-dim);text-transform:uppercase;letter-spacing:0.06em;margin-top:4px;}
+  .case-file h3{font-size:26px;text-transform:uppercase;color:var(--cream);margin-bottom:16px;max-width:640px;line-height:1.2;}
+  .case-file p{font-size:15px;color:#cfc9bb;max-width:680px;margin-bottom:14px;}
+  .case-trail{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:28px 0 8px;border-top:1px solid var(--hair);}
+  .case-trail .step{padding:18px 18px 4px 0;border-right:1px solid var(--hair);margin-right:18px;}
+  .case-trail .step:last-child{border-right:none;margin-right:0;}
+  .case-trail .when{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--orange);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:6px;}
+  .case-trail .what{font-family:'Oswald',sans-serif;font-size:15px;text-transform:uppercase;color:var(--cream);margin-bottom:6px;line-height:1.25;}
+  .case-trail .det{font-size:13px;color:#b8b3a5;line-height:1.55;}
+  .findings{margin-top:26px;padding-top:22px;border-top:1px solid var(--hair);}
+  .findings .ft{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--cream-dim);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:12px;}
+  .findings ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+  .findings li{font-size:14px;color:#d8d2c4;padding-left:16px;position:relative;}
+  .findings li::before{content:"→";position:absolute;left:0;color:var(--orange);}
+  .case-figures{display:flex;gap:44px;margin-top:30px;flex-wrap:wrap;}
+  .case-figures .figure{font-family:'Oswald',sans-serif;font-size:52px;color:var(--orange);font-weight:600;line-height:1;}
+  .case-figures .lab{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--cream-dim);text-transform:uppercase;letter-spacing:0.06em;margin-top:6px;max-width:190px;}
+  @media(max-width:860px){
+    .case-file{padding:32px 24px;}
+    .case-trail{grid-template-columns:1fr 1fr;}
+    .case-trail .step:nth-child(2n){border-right:none;margin-right:0;}
+    .findings ul{grid-template-columns:1fr;}
+  }
+  @media(max-width:520px){.case-trail{grid-template-columns:1fr;}.case-trail .step{border-right:none;margin-right:0;border-bottom:1px solid var(--hair);padding-bottom:16px;}}
 
-  /* education route */
+  /* education */
   .edu-line{position:relative;padding-left:36px;}
   .edu-line::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:repeating-linear-gradient(to bottom, var(--ink) 0 8px, transparent 8px 16px);}
   .edu-stop{position:relative;padding-bottom:34px;}
   .edu-stop:last-child{padding-bottom:0;}
   .edu-stop::before{content:"";position:absolute;left:-36px;top:2px;width:20px;height:20px;border-radius:50%;background:var(--paper);border:3px solid var(--orange-dim);}
+  .edu-stop.now::before{background:var(--orange);border-color:var(--orange);}
   .edu-stop .deg{font-family:'Oswald',sans-serif;font-size:19px;text-transform:uppercase;color:var(--ink);font-weight:600;}
   .edu-stop .school{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--orange-dim);margin:3px 0 8px;text-transform:uppercase;}
-  .edu-stop .meta{font-size:13.5px;color:#5c5548;}
+  .edu-stop .meta{font-size:13.5px;color:#5c5548;max-width:820px;}
+  .edu-stop .meta b{color:var(--ink);font-weight:600;}
 
   /* projects */
-  .proj-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
-  .proj-card{border:1.5px solid var(--ink);padding:22px 22px;background:var(--paper);}
+  .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .proj-card{border:1.5px solid var(--ink);padding:22px;background:var(--paper);display:flex;flex-direction:column;}
   .proj-card .plabel{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--orange-dim);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:8px;}
-  .proj-card h4{font-size:18px;text-transform:uppercase;margin-bottom:4px;color:var(--ink);}
-  .proj-card .pcourse{font-size:12.5px;color:#5c5548;margin-bottom:12px;font-family:'IBM Plex Mono',monospace;}
+  .proj-card h4{font-size:18px;text-transform:uppercase;margin-bottom:4px;color:var(--ink);line-height:1.25;}
+  .proj-card .pcourse{font-size:12px;color:#5c5548;margin-bottom:12px;font-family:'IBM Plex Mono',monospace;}
   .proj-card p{font-size:14px;color:#2c2820;}
-  @media(max-width:800px){.proj-grid{grid-template-columns:1fr;}}
+  .proj-card .stack{margin-top:auto;padding-top:14px;display:flex;flex-wrap:wrap;gap:6px;}
+  .proj-card .stack span{font-family:'IBM Plex Mono',monospace;font-size:10.5px;padding:3px 7px;border:1px solid var(--line-warm);color:#5c5548;}
+  @media(max-width:900px){.proj-grid{grid-template-columns:1fr;}}
 
   /* publications */
+  .pub-group{font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:var(--orange-dim);margin:30px 0 4px;}
+  .pub-group:first-child{margin-top:0;}
   .pub-row{
-    display:grid;grid-template-columns:70px 1fr auto;gap:18px;align-items:start;
+    display:grid;grid-template-columns:50px 1fr auto;gap:18px;align-items:start;
     padding:16px 0;border-bottom:1px solid var(--line-warm);
   }
-  .pub-row:last-child{border-bottom:none;}
-  .pub-num{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#5c5548;}
+  .pub-num{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#5c5548;padding-top:2px;}
   .pub-title{font-size:15px;font-weight:600;color:var(--ink);line-height:1.4;}
-  .pub-meta{font-size:12.5px;color:#5c5548;margin-top:3px;font-family:'IBM Plex Mono',monospace;}
+  .pub-title a{text-decoration:none;border-bottom:1px solid var(--line-warm);}
+  .pub-title a:hover{color:var(--orange-dim);border-color:var(--orange-dim);}
+  .pub-meta{font-size:12.5px;color:#5c5548;margin-top:4px;font-family:'IBM Plex Mono',monospace;line-height:1.55;}
+  .pub-badges{display:flex;flex-direction:column;gap:6px;align-items:flex-end;}
   .pub-badge{
     font-family:'IBM Plex Mono',monospace;font-size:10px;text-transform:uppercase;
     letter-spacing:0.05em;padding:4px 8px;border:1px solid var(--orange-dim);color:var(--orange-dim);
-    white-space:nowrap;height:fit-content;
+    white-space:nowrap;
+  }
+  @media(max-width:640px){
+    .pub-row{grid-template-columns:34px 1fr;}
+    .pub-badges{grid-column:2;flex-direction:row;align-items:flex-start;}
   }
 
   /* skills */
   .skill-cats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
   .skill-cat .cat-title{font-family:'IBM Plex Mono',monospace;font-size:11.5px;text-transform:uppercase;letter-spacing:0.06em;color:var(--orange-dim);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--ink);}
   .tag-list{display:flex;flex-wrap:wrap;gap:7px;}
-  .tag{
-    font-size:12.5px;padding:5px 10px;background:var(--paper-2);border:1px solid var(--line-warm);color:#2c2820;
-  }
+  .tag{font-size:12.5px;padding:5px 10px;background:var(--paper-2);border:1px solid var(--line-warm);color:#2c2820;}
   @media(max-width:800px){.skill-cats{grid-template-columns:1fr;}}
 
-  /* footer panel */
+  /* footer */
   footer{background:var(--asphalt);padding:60px 0 40px;}
-  .foot-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:36px;margin-bottom:48px;}
+  .foot-cta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;padding-bottom:40px;margin-bottom:40px;border-bottom:1px solid var(--hair);}
+  .foot-cta h3{font-size:clamp(26px,4vw,38px);text-transform:uppercase;line-height:1.05;}
+  .foot-cta h3 span{color:var(--orange);}
+  .btn{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:12.5px;text-transform:uppercase;letter-spacing:0.08em;text-decoration:none;padding:12px 18px;border:1.5px solid var(--orange);color:var(--asphalt);background:var(--orange);transition:background .15s,color .15s;}
+  .btn:hover{background:transparent;color:var(--orange);}
+  .btn.ghost{background:transparent;color:var(--cream);border-color:var(--hair);}
+  .btn.ghost:hover{border-color:var(--orange);color:var(--orange);}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;}
+  .foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:36px;margin-bottom:48px;}
   .foot-col .foot-title{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--orange);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:14px;}
   .foot-col li{list-style:none;font-size:13.5px;color:var(--cream-dim);padding:5px 0;}
   .foot-col li strong{color:var(--cream);font-weight:500;}
+  .foot-col a{text-decoration:none;}
+  .foot-col a:hover{color:var(--orange);}
   .foot-bottom{
     border-top:1px solid var(--hair);padding-top:24px;
     display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
     font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--steel);text-transform:uppercase;letter-spacing:0.05em;
   }
-  .foot-bottom a{color:var(--orange);text-decoration:none;}
   @media(max-width:800px){.foot-grid{grid-template-columns:1fr;}}
 
   .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease;}
   .reveal.in{opacity:1;transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){
+    .reveal{opacity:1;transform:none;transition:none;}
+    .route .fill{transition:none;}
+    .manifest-tag .dot{animation:none;}
+  }
 
   ::-webkit-scrollbar{width:10px;}
   ::-webkit-scrollbar-track{background:var(--asphalt);}
@@ -243,28 +331,37 @@
 
 <header class="nav">
   <div class="nav-inner">
-    <div class="brand"><span class="brand-mark">SS</span> Shreyansh Srinivasan</div>
+    <a class="brand" href="#top"><span class="brand-mark">SS</span> Shreyansh Srinivasan</a>
     <nav class="links">
       <a href="#route">Route</a>
       <a href="#experience">Experience</a>
-      <a href="#investigation">Investigation</a>
+      <a href="#research">Research</a>
       <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
       <a href="#publications">Publications</a>
       <a href="#skills">Skills</a>
     </nav>
   </div>
 </header>
 
-<section class="hero">
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
   <div class="wrap">
-    <div class="manifest-tag"><span class="dot"></span> Manifest No. SCM-2027 — Status: In Transit to Graduation, Dec 2027</div>
+    <div class="manifest-tag"><span class="dot"></span> Manifest No. SCM-2026 — Status: In transit · MS Digital Supply Chain, Cal Poly Pomona</div>
     <h1>Shreyansh <span>Srinivasan</span></h1>
-    <div class="role">Supply Chain & Logistics — Freight Risk and Fraud Research — Operations Analytics</div>
-    <p class="lede">PMP-certified logistics professional who spent three-plus years running U.S. truckload dispatch from the inside, and now researches the fraud patterns that operation exposed. Currently finishing a STEM-designated M.S. in Digital Supply Chain Management at Cal Poly Pomona.</p>
+    <div class="role"><b>Supply Chain &amp; Logistics Analyst</b> — Freight Operations &amp; Carrier Fraud Prevention<br>Power BI · SQL · SAP S/4HANA · PMP</div>
+    <p class="lede">Started on the dispatch floor booking loads, chasing PODs and working night shifts to keep U.S. freight moving. Grew from coordinator to analyst to leading a nine-person dispatch and brokerage team at BDQ Logistics. Now turns that hands-on freight experience into dashboards and published research on carrier fraud, while completing a STEM-designated M.S. in Digital Supply Chain Management at Cal Poly Pomona.</p>
+    <div class="open-to">
+      <span class="ot-label">Open to</span>
+      <span class="chip">Supply Chain Analyst</span>
+      <span class="chip">Logistics / Transportation Analyst</span>
+      <span class="chip">Operations</span>
+      <span class="chip">Project / Program Management</span>
+    </div>
   </div>
   <div class="wrap">
     <div class="contact-strip">
-      <div class="cell"><div class="label">Based in</div><div class="value">San Diego, CA 92115</div></div>
+      <div class="cell"><div class="label">Based in</div><div class="value">San Diego, CA</div></div>
       <div class="cell"><div class="label">Phone</div><a class="value" href="tel:+16196758577">(619) 675-8577</a></div>
       <div class="cell"><div class="label">Email</div><a class="value" href="mailto:shreyansh.srini@gmail.com">shreyansh.srini@gmail.com</a></div>
       <div class="cell"><div class="label">LinkedIn</div><a class="value" href="https://linkedin.com/in/shreyanshsrinivasan" target="_blank" rel="noopener">linkedin.com/in/shreyanshsrinivasan</a></div>
@@ -272,57 +369,65 @@
   </div>
 </section>
 
+<!-- ================= ROUTE ================= -->
 <section class="route-section" id="route">
   <div class="wrap">
-    <svg class="route-svg" id="routeSvg" viewBox="0 0 1016 190" xmlns="http://www.w3.org/2000/svg">
-      <line x1="20" y1="110" x2="996" y2="110" stroke="#3a4250" stroke-width="2" stroke-dasharray="10 10"/>
-      <path id="routePath" d="M20,110 L996,110" stroke="#ff6a2b" stroke-width="3" fill="none" stroke-dasharray="1000" stroke-dashoffset="1000"/>
-      <g class="stop" transform="translate(60,110)">
-        <circle r="8" fill="#14181f" stroke="#ff6a2b" stroke-width="3"/>
-        <text y="-24" text-anchor="middle" fill="#f2ece0" font-family="Oswald" font-size="13" font-weight="600">2019</text>
-        <text y="34" text-anchor="middle" fill="#b8b3a5" font-family="IBM Plex Mono" font-size="10">BBA — NAVRACHANA U.</text>
-        <text y="48" text-anchor="middle" fill="#b8b3a5" font-family="IBM Plex Mono" font-size="10">Vadodara, India</text>
-      </g>
-      <g class="stop" transform="translate(280,110)">
-        <circle r="8" fill="#14181f" stroke="#ff6a2b" stroke-width="3"/>
-        <text y="-24" text-anchor="middle" fill="#f2ece0" font-family="Oswald" font-size="13" font-weight="600">2020–23</text>
-        <text y="34" text-anchor="middle" fill="#b8b3a5" font-family="IBM Plex Mono" font-size="10">SR. DISPATCH — BDQ LOGISTICS</text>
-        <text y="48" text-anchor="middle" fill="#b8b3a5" font-family="IBM Plex Mono" font-size="10">U.S. freight lanes</text>
-      </g>
-      <g class="stop" transform="translate(500,110)">
-        <circle r="9" fill="#14181f" stroke="#ffc23c" stroke-width="3"/>
-        <text y="-24" text-anchor="middle" fill="#ffc23c" font-family="Oswald" font-size="13" font-weight="600">2025</text>
-        <text y="34" text-anchor="middle" fill="#b8b3a5" font-family="IBM Plex Mono" font-size="10">$700M FRAUD PATTERN</text>
-        <text y="48" text-anchor="middle" fill="#b8b3a5" font-family="IBM Plex Mono" font-size="10">Covered by Barchart</text>
-      </g>
-      <g class="stop" transform="translate(720,110)">
-        <circle r="8" fill="#14181f" stroke="#ff6a2b" stroke-width="3"/>
-        <text y="-24" text-anchor="middle" fill="#f2ece0" font-family="Oswald" font-size="13" font-weight="600">2023–25</text>
-        <text y="34" text-anchor="middle" fill="#b8b3a5" font-family="IBM Plex Mono" font-size="10">MBA — ALLIANT INT'L U.</text>
-        <text y="48" text-anchor="middle" fill="#b8b3a5" font-family="IBM Plex Mono" font-size="10">Top 1% of class</text>
-      </g>
-      <g class="stop" transform="translate(950,110)">
-        <circle r="9" fill="#ff6a2b" stroke="#ff6a2b" stroke-width="3"/>
-        <text y="-24" text-anchor="middle" fill="#ff6a2b" font-family="Oswald" font-size="13" font-weight="600">2026–27</text>
-        <text y="34" text-anchor="middle" fill="#f2ece0" font-family="IBM Plex Mono" font-size="10">MSDSCM — CAL POLY POMONA</text>
-        <text y="48" text-anchor="middle" fill="#b8b3a5" font-family="IBM Plex Mono" font-size="10">STEM-designated</text>
-      </g>
-    </svg>
+    <div class="route-head">Route history — every stop on the lane so far</div>
+    <div class="route" id="route-line">
+      <div class="fill"></div>
+      <div class="stop">
+        <div class="yr">2019</div><div class="node"></div>
+        <div class="what">BBA begins</div>
+        <div class="where">Navrachana U., Vadodara</div>
+      </div>
+      <div class="stop">
+        <div class="yr">2020</div><div class="node"></div>
+        <div class="what">Logistics Coordinator</div>
+        <div class="where">BDQ Logistics</div>
+      </div>
+      <div class="stop">
+        <div class="yr">2021</div><div class="node"></div>
+        <div class="what">Logistics Analyst</div>
+        <div class="where">BDQ Logistics</div>
+      </div>
+      <div class="stop">
+        <div class="yr">2022</div><div class="node"></div>
+        <div class="what">Ops &amp; Analytics Lead</div>
+        <div class="where">9-person team</div>
+      </div>
+      <div class="stop">
+        <div class="yr">2023</div><div class="node"></div>
+        <div class="what">MBA begins</div>
+        <div class="where">Alliant Int'l U., San Diego</div>
+      </div>
+      <div class="stop hl">
+        <div class="yr">2025</div><div class="node"></div>
+        <div class="what">Barchart feature</div>
+        <div class="where">MBA done, top 1%</div>
+      </div>
+      <div class="stop now">
+        <div class="yr">2026 →</div><div class="node"></div>
+        <div class="what">MS Digital SCM</div>
+        <div class="where">Cal Poly Pomona</div>
+      </div>
+    </div>
     <div class="route-caption">Freight lane, career edition — origin Vadodara, current destination San Diego</div>
   </div>
 </section>
 
+<!-- ================= IMPACT ================= -->
 <section class="impact">
   <div class="wrap">
     <div class="impact-grid">
-      <div class="stat"><div class="num">30–40+</div><div class="cap">Truckloads dispatched weekly</div></div>
-      <div class="stat"><div class="num">9</div><div class="cap">Dispatchers led as team supervisor</div></div>
-      <div class="stat"><div class="num">$700M</div><div class="cap">Industry fraud threat exposed</div></div>
-      <div class="stat"><div class="num">8</div><div class="cap">Peer-reviewed and industry publications</div></div>
+      <div class="stat"><div class="num">30–40+</div><div class="cap">Full truckloads dispatched weekly</div></div>
+      <div class="stat"><div class="num">9</div><div class="cap">Person dispatch &amp; brokerage team led</div></div>
+      <div class="stat"><div class="num">3</div><div class="cap">Roles in 3 yrs 9 mos at BDQ Logistics</div></div>
+      <div class="stat"><div class="num">8</div><div class="cap">Journal publications, 2 in Springer Nature</div></div>
     </div>
   </div>
 </section>
 
+<!-- ================= 01 SUMMARY ================= -->
 <section class="paper-section" id="about">
   <div class="wrap">
     <div class="section-head">
@@ -330,16 +435,18 @@
     </div>
     <div class="about-body reveal">
       <div>
-        <p>PMP-certified supply chain and logistics professional with over three years running U.S. truckload dispatch, carrier sourcing, and freight brokerage operations, currently completing a STEM-designated M.S. in Digital Supply Chain Management at Cal Poly Pomona.</p>
-        <p>Experienced across load planning, carrier vetting and onboarding, rate negotiation, capacity planning, vendor performance management, and purchase-to-pay execution, working in TMS, WMS, and SAP S/4HANA environments. Author of eight peer-reviewed and industry publications on freight fraud, supply chain risk, and transportation security, including two in Springer Nature journals. Detected and documented a large-scale double-brokering pattern later covered by a Barchart investigation into a $700M industry-wide problem.</p>
+        <p>PMP-certified supply chain and logistics analyst with nearly four years in U.S. truckload operations at BDQ Logistics, an offshore dispatch and operations center supporting a U.S. asset-based carrier and its sister brokerage. Moved from coordinator to analyst to Operations &amp; Analytics Lead, running a nine-person dispatch and brokerage team across overnight U.S. operations.</p>
+        <p>Works across load planning, carrier sourcing and vetting, rate negotiation, capacity planning, USA–Mexico cross-border coordination, and carrier invoice and settlement reconciliation. Builds Excel, Power BI and SQL reporting for lane profitability, carrier performance and on-time delivery.</p>
+        <p>Turned what he saw on the dispatch floor into research on freight fraud: an industry feature for Barchart on the $700M freight fraud crisis, two Springer Nature journal papers, and RigReady, a carrier fraud risk-scoring tool built at Cal Poly Pomona.</p>
       </div>
       <div class="stamp-card">
         <div class="stamp-title">Credential check</div>
         <ul>
-          <li><span>Certification</span><span>PMP, PMI (2024–2030)</span></li>
-          <li><span>Current program</span><span>MSDSCM, Cal Poly Pomona</span></li>
+          <li><span>Certification</span><span>PMP, PMI (valid through 2030)</span></li>
+          <li><span>Current program</span><span>MS Digital SCM, Cal Poly Pomona</span></li>
           <li><span>GPA</span><span>3.5 / 4.0</span></li>
-          <li><span>Prior degree</span><span>MBA, Alliant Int'l (Top 1%)</span></li>
+          <li><span>Prior degree</span><span>MBA, Alliant Int'l (Top 1%, 3.81)</span></li>
+          <li><span>Industry</span><span>3 yrs 9 mos, U.S. freight</span></li>
           <li><span>Languages</span><span>EN · HI · GU · ML</span></li>
         </ul>
       </div>
@@ -347,122 +454,218 @@
   </div>
 </section>
 
-<section class="paper-section" id="experience" style="background:var(--paper-2);">
+<!-- ================= 02 EXPERIENCE ================= -->
+<section class="paper-section alt" id="experience">
   <div class="wrap">
     <div class="section-head">
       <span class="idx">02</span><h2>Experience</h2><span class="sub">Dispatch log</span>
     </div>
     <div class="reveal">
-      <div class="log-entry">
-        <div class="log-date">Jan 2020 –<br>Sep 2023</div>
-        <div>
-          <div class="log-role">Operations Supervisor / Senior Dispatch Executive</div>
-          <div class="log-org">BDQ Logistics — U.S. freight lanes, Vadodara, India</div>
-          <ul class="log-role-list">
-            <li>Planned and dispatched 30 to 40+ truckload shipments weekly across U.S. freight lanes, leading a nine-person dispatch team to on-time pickup and delivery targets.</li>
-            <li>Managed the full load lifecycle — carrier sourcing and onboarding, rate negotiation, load booking, and real-time shipment tracking — while maintaining accurate dispatch, DOT compliance, and billing records.</li>
-            <li>Owned weekly KPI reporting across on-time pickup, on-time delivery, cost per load, and carrier performance scorecards; reviewed results with the team and drove corrective action on misses.</li>
-            <li>Detected and documented a large-scale freight fraud and double-brokering pattern through dispatch data analysis, later featured in a Barchart exposé on a $700M industry-wide threat.</li>
-            <li>Planned capacity ahead of peak demand periods, reallocating coverage when constraints emerged to protect priority freight and avoid service failures.</li>
-            <li>Automated invoicing and reconciliation workflows in Excel, cutting manual data-entry errors and accelerating billing cycles.</li>
-            <li>Built carrier-vetting standard operating procedures and trained new dispatchers on TMS load tracking, improving team consistency and throughput.</li>
-            <li>Partnered cross-functionally with sourcing, compliance, and finance teams to resolve escalations and keep documentation accurate across systems.</li>
-          </ul>
+
+      <div class="co-block">
+        <div class="co-head">
+          <div class="co-name">BDQ Logistics</div>
+          <div class="co-tenure">Jan 2020 – Sep 2023 · 3 yrs 9 mos · Full-time</div>
+        </div>
+        <div class="co-ctx">
+          <span class="loc">Vadodara, Gujarat, India — U.S. freight lanes</span>
+          Offshore dispatch and operations center for U.S. trucking, supporting BDQ Logistics Inc. (a U.S. asset-based carrier) and sister brokerage STC Transport.
+        </div>
+
+        <div class="ladder">
+          <div class="rung top">
+            <div class="log-date">Aug 2022 –<br>Sep 2023</div>
+            <div>
+              <div class="log-role">Operations &amp; Analytics Lead <span class="promo">Promoted</span></div>
+              <ul class="log-role-list">
+                <li>Led a nine-person dispatch and brokerage team across overnight U.S. operations, handling escalations and key client loads.</li>
+                <li>Managed workflow standardization projects from planning to rollout for carrier onboarding, carrier vetting and POD/BOL processes, writing the SOPs and training dispatchers on the new process.</li>
+                <li>Tracked project tasks, owners and deadlines in Asana, Smartsheet and MS Project to keep process changes on schedule.</li>
+                <li>Owned weekly KPI reporting to leadership on lane margins, on-time delivery and carrier performance, then drove corrective action with the team on misses.</li>
+                <li>Vetted brokered carriers (MC/DOT authority, insurance, identity) to stop double brokering and fraud.</li>
+                <li>Reconciled carrier invoices, rate confirmations and factoring company settlements before payout.</li>
+                <li>Coordinated with sourcing, compliance and finance stakeholders to resolve escalations and keep documentation accurate across systems.</li>
+                <li>Recognized as a top performer and trusted with high-value loads and key clients.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="rung">
+            <div class="log-date">Apr 2021 –<br>Jul 2022</div>
+            <div>
+              <div class="log-role">Logistics Analyst <span class="promo">Promoted</span></div>
+              <ul class="log-role-list">
+                <li>Built Excel and Power BI dashboards for lane profitability, deadhead miles and carrier on-time delivery (OTD) scorecards.</li>
+                <li>Analyzed lane and margin data to support rate negotiation, pricing and carrier selection.</li>
+                <li>Wrote SQL queries to pull load, carrier and billing data for weekly operations reports.</li>
+                <li>Tracked detention and accessorial charges to recover missed revenue.</li>
+                <li>Used load boards and pricing tools to track market changes and find profitable lanes.</li>
+                <li>Led a process-improvement project automating invoicing and reconciliation workflows in Excel, cutting manual data-entry errors and speeding up billing.</li>
+                <li>Planned capacity ahead of peak demand periods, reallocating coverage when constraints came up to protect priority freight.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="rung">
+            <div class="log-date">Jan 2020 –<br>Mar 2021</div>
+            <div>
+              <div class="log-role">Logistics Coordinator</div>
+              <ul class="log-role-list">
+                <li>Planned and dispatched 30–40+ full truckload shipments per week across U.S. lanes.</li>
+                <li>Negotiated load rates with brokers and shippers, and handled track-and-trace from pickup to delivery.</li>
+                <li>Coordinated USA–Mexico cross-border loads through Tijuana, including customs paperwork.</li>
+                <li>Managed rate confirmations, PODs/BOLs and accessorials for accurate billing.</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="log-entry">
-        <div class="log-date">Jan 2024 –<br>Oct 2025</div>
-        <div>
-          <div class="log-role">Library Associate (Part-Time)</div>
-          <div class="log-org">Alliant International University — San Diego, CA</div>
-          <ul class="log-role-list">
-            <li>Supported daily circulation operations, inventory accuracy, and records management while completing a full-time MBA.</li>
-            <li>Organized and maintained library resources and systems, contributing to an efficient study environment.</li>
-          </ul>
+
+      <div class="co-block">
+        <div class="simple-entry">
+          <div class="log-date">Jan 2024 –<br>Oct 2025</div>
+          <div>
+            <div class="log-role">Library Associate (Part-Time)</div>
+            <div class="log-org">Alliant International University — San Diego, CA</div>
+            <ul class="log-role-list">
+              <li>Supported daily library operations, circulation and records management while completing a full-time MBA.</li>
+              <li>Assisted students with research needs, organized resources, and helped maintain a productive study environment.</li>
+              <li>Worked closely with staff on administrative tasks and student support.</li>
+            </ul>
+          </div>
         </div>
       </div>
+
     </div>
   </div>
 </section>
 
-<section class="paper-section" id="investigation">
+<!-- ================= 03 RESEARCH ================= -->
+<section class="paper-section" id="research">
   <div class="wrap">
     <div class="section-head">
-      <span class="idx">03</span><h2>Investigation on record</h2><span class="sub">Case file</span>
+      <span class="idx">03</span><h2>Freight fraud research</h2><span class="sub">Case file</span>
     </div>
     <div class="case-file reveal">
-      <div class="tag">Case: Double-Brokering / Phantom Shipment Fraud</div>
-      <h3>The $700M pattern found inside routine dispatch data</h3>
-      <p>While running truckload dispatch at BDQ Logistics, recurring inconsistencies in carrier verification and load re-assignment surfaced a large-scale double-brokering pattern — freight being re-brokered without authorization, obscuring who actually held the load. The investigation that followed was later covered by Barchart in a look at a $700M industry-wide threat, and now anchors a research program spanning transportation security, supply chain risk, and AI-driven fraud detection.</p>
+      <div class="tag">Case: Double brokering · Phantom shipments · Carrier identity fraud</div>
+      <h3>From the dispatch floor to Springer Nature</h3>
+      <p>Over nearly four years in freight brokerage and dispatch, double brokering, fake carrier setups and identity fraud went from occasional headaches to near-daily risk. Vetting brokered carriers on MC/DOT authority, insurance and identity was part of the job. That front-line view became a research program on transportation security, supply chain risk and fraud detection.</p>
+
+      <div class="case-trail">
+        <div class="step">
+          <div class="when">2020 – 2023</div>
+          <div class="what">On the floor</div>
+          <div class="det">Carrier vetting and onboarding SOPs at BDQ Logistics to stop double brokering before loads moved.</div>
+        </div>
+        <div class="step">
+          <div class="when">May 2025</div>
+          <div class="what">Barchart feature</div>
+          <div class="det">Wrote "Inside the $700M Freight Fraud Crisis": double brokering, ghost tracking, cargo theft, and crime rings using U.S. shell identities.</div>
+        </div>
+        <div class="step">
+          <div class="when">Jan 2026</div>
+          <div class="what">Journal of Transportation Security</div>
+          <div class="det">Phantom shipment fraud through a transportation-security lens: verification gaps and coordination failures.</div>
+        </div>
+        <div class="step">
+          <div class="when">2026</div>
+          <div class="what">Security Journal + RigReady</div>
+          <div class="det">Fifteen interviews with UK freight practitioners, plus a carrier fraud risk-scoring tool built at Cal Poly Pomona.</div>
+        </div>
+      </div>
+
+      <div class="findings">
+        <div class="ft">What practitioners said — Security Journal study</div>
+        <ul>
+          <li>Fraud detection is still mostly reactive. Firms tend to catch it after the money is gone.</li>
+          <li>Technology cuts both ways: GPS and real-time tracking help, but digital brokerage also made impersonation easier.</li>
+          <li>Smaller operators are the most exposed, with no shared blacklist or verification system to rely on.</li>
+        </ul>
+      </div>
+
       <div class="case-figures">
-        <div class="fg"><span class="figure">$700M</span><div class="lab">Scale of threat covered</div></div>
-        <div class="fg"><span class="figure">2</span><div class="lab">Springer Nature journal placements</div></div>
-        <div class="fg"><span class="figure">8</span><div class="lab">Publications building on the case</div></div>
+        <div><div class="figure">$700M</div><div class="lab">Freight fraud crisis analyzed in Barchart feature</div></div>
+        <div><div class="figure">15</div><div class="lab">Practitioner interviews, Security Journal study</div></div>
+        <div><div class="figure">2</div><div class="lab">Springer Nature papers on freight fraud</div></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="paper-section" id="education" style="background:var(--paper-2);">
+<!-- ================= 04 EDUCATION ================= -->
+<section class="paper-section alt" id="education">
   <div class="wrap">
     <div class="section-head">
       <span class="idx">04</span><h2>Education</h2><span class="sub">Route history</span>
     </div>
     <div class="edu-line reveal">
-      <div class="edu-stop">
+      <div class="edu-stop now">
         <div class="deg">M.S., Digital Supply Chain Management (STEM-Designated)</div>
         <div class="school">California State Polytechnic University, Pomona</div>
-        <div class="meta">Jan 2026 – Expected May 2027 · GPA 3.5/4.0 · Supply Chain Analytics, Demand Forecasting, Logistics & Transportation Management, Procurement & Sourcing, SAP S/4HANA, Operations Strategy, Optimization Methods, Predictive & Prescriptive Analytics, Negotiation, AI Studio.</div>
+        <div class="meta"><b>Jan 2026 – Present · GPA 3.5/4.0.</b> Supply Chain Analytics, Demand Forecasting, Logistics &amp; Transportation Management, Procurement &amp; Sourcing, SAP S/4HANA, Operations Strategy, Optimization Methods, Predictive &amp; Prescriptive Analytics, Negotiation, AI Studio.</div>
       </div>
       <div class="edu-stop">
         <div class="deg">MBA, Management and Leadership</div>
         <div class="school">Alliant International University, San Diego, CA</div>
-        <div class="meta">Oct 2023 – Oct 2025 · GPA 3.81/4.0 · Graduated top 1% of class · Student Government Association member, 2024.</div>
+        <div class="meta"><b>Oct 2023 – Oct 2025 · GPA 3.81/4.0 · Graduated top 1% of class.</b> Coursework in project management, supply chain and logistics, statistical analysis for business decisions, marketing, finance and strategy. Student Government Association member, 2024.</div>
       </div>
       <div class="edu-stop">
         <div class="deg">BBA, Business Administration and Management</div>
         <div class="school">Navrachana University, Vadodara, Gujarat, India</div>
-        <div class="meta">Jul 2019 – Jun 2022 · Marketer of the Year, 2022.</div>
+        <div class="meta"><b>Jul 2019 – Jun 2022.</b> Marketer of the Year, 2022.</div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- ================= 05 PROJECTS ================= -->
 <section class="paper-section" id="projects">
   <div class="wrap">
     <div class="section-head">
-      <span class="idx">05</span><h2>Academic projects</h2><span class="sub">Field builds</span>
+      <span class="idx">05</span><h2>Projects</h2><span class="sub">Field builds</span>
     </div>
     <div class="proj-grid reveal">
       <div class="proj-card">
-        <div class="plabel">2026</div>
-        <h4>RigReady Carrier Fraud Risk Dashboard</h4>
+        <div class="plabel">2026 · Selected for individual presentation</div>
+        <h4>RigReady Carrier Fraud Risk Tool</h4>
         <div class="pcourse">TOM 6500, AI Studio — Cal Poly Pomona</div>
-        <p>Built a self-contained HTML/JavaScript dashboard scoring synthetic carrier profiles across nine fraud indicators covering identity, compliance, and behavioral red flags. Selected by faculty for individual presentation.</p>
+        <p>AI-assisted tool that scores carrier fraud risk. Built as a self-contained HTML/JavaScript dashboard that rates synthetic carrier profiles across nine fraud indicators covering identity, compliance and behavioral red flags. Selected by faculty for individual presentation.</p>
+        <div class="stack"><span>HTML</span><span>JavaScript</span><span>Risk scoring</span></div>
       </div>
       <div class="proj-card">
         <div class="plabel">2026</div>
         <h4>Petro Refinery Production Optimization Model</h4>
         <div class="pcourse">Optimization Methods — Cal Poly Pomona</div>
-        <p>Built a linear programming model in Excel Solver optimizing production mix across capacity and raw material constraints, using shadow-price analysis to identify binding bottlenecks and inform capacity investment recommendations.</p>
+        <p>Linear programming model in Excel Solver optimizing production mix across capacity and raw-material constraints, using shadow-price analysis to identify binding bottlenecks and inform capacity investment recommendations.</p>
+        <div class="stack"><span>Excel Solver</span><span>Linear programming</span></div>
+      </div>
+      <div class="proj-card">
+        <div class="plabel">2021 – 2022 · BDQ Logistics</div>
+        <h4>Lane Profitability &amp; Carrier OTD Dashboards</h4>
+        <div class="pcourse">Operations reporting — on the job</div>
+        <p>Excel and Power BI dashboards for lane profitability, deadhead miles and carrier on-time delivery scorecards, fed by SQL pulls of load, carrier and billing data for weekly operations reporting.</p>
+        <div class="stack"><span>Power BI</span><span>SQL</span><span>Excel</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="paper-section" id="publications" style="background:var(--paper-2);">
+<!-- ================= 06 PUBLICATIONS ================= -->
+<section class="paper-section alt" id="publications">
   <div class="wrap">
     <div class="section-head">
       <span class="idx">06</span><h2>Publications</h2><span class="sub">Manifest of record</span>
     </div>
     <div class="reveal">
+
+      <div class="pub-group">Freight fraud &amp; transportation security</div>
       <div class="pub-row">
         <div class="pub-num">01</div>
         <div>
           <div class="pub-title">Freight Fraud in UK Supply Chains: Practitioner Perspectives on Trends, Risks, and Mitigation Strategies</div>
-          <div class="pub-meta">Security Journal, Springer Nature · July 2026 · Qualitative study based on fifteen semi-structured interviews with UK logistics practitioners, including freight brokers, fleet owners, dispatchers, compliance officers, and independent truckers.</div>
+          <div class="pub-meta">Security Journal, Springer Nature · July 2026 · Qualitative study based on fifteen semi-structured interviews with UK logistics practitioners, including freight brokers, fleet owners, dispatchers, compliance officers and independent truckers.</div>
         </div>
-        <div class="pub-badge">Springer Nature</div>
+        <div class="pub-badges"><div class="pub-badge">Springer Nature</div></div>
       </div>
       <div class="pub-row">
         <div class="pub-num">02</div>
@@ -470,63 +673,74 @@
           <div class="pub-title">The Phantom Shipment Threat: Strengthening Transportation Security Against Freight Fraud in Global Supply Chains</div>
           <div class="pub-meta">Journal of Transportation Security, Springer Nature · January 2026 · Examines phantom shipment fraud through a transportation security lens, focusing on systemic verification gaps and coordination failures.</div>
         </div>
-        <div class="pub-badge">Springer Nature</div>
+        <div class="pub-badges"><div class="pub-badge">Springer Nature</div></div>
       </div>
       <div class="pub-row">
         <div class="pub-num">03</div>
         <div>
-          <div class="pub-title">Posthuman Citizenship: Rethinking Political Subjectivity in Data-Driven Societies</div>
-          <div class="pub-meta">Journal of Posthumanism · August 2025</div>
+          <div class="pub-title">Inside the $700M Freight Fraud Crisis: How One Analyst Exposed a Hidden Supply Chain Threat</div>
+          <div class="pub-meta">Barchart · May 2025 · Industry article drawing on hands-on dispatch experience at BDQ Logistics, covering double brokering, ghost tracking, cargo theft, and the adoption gap in carrier identity verification tools.</div>
         </div>
+        <div class="pub-badges"><div class="pub-badge">Industry feature</div></div>
       </div>
+
+      <div class="pub-group">Supply chain risk, crisis management &amp; digital operations</div>
       <div class="pub-row">
         <div class="pub-num">04</div>
         <div>
           <div class="pub-title">Reconceptualizing the Interface Between Supply Chain Risk Management and Business Continuity Management: A Boundary Clarification and Integration Framework</div>
-          <div class="pub-meta">International Journal of Innovation Studies, KeAi Publishing (Q1) · June 2025</div>
+          <div class="pub-meta">International Journal of Innovation Studies, KeAi Publishing · June 2025</div>
         </div>
-        <div class="pub-badge">Q1</div>
+        <div class="pub-badges"><div class="pub-badge">Q1</div></div>
       </div>
       <div class="pub-row">
         <div class="pub-num">05</div>
         <div>
-          <div class="pub-title">Optimising Crisis Management Systems in Logistics and Transportation Using AI Models and Simulation Tools</div>
-          <div class="pub-meta">Journal of Information Systems Engineering and Management · May 2025</div>
+          <div class="pub-title"><a href="https://jisem-journal.com/index.php/journal/article/view/9045" target="_blank" rel="noopener">Optimising Crisis Management Systems Through Data-Driven Risk Communication Models: An ISM Approach to Enhancing Organisational Resilience</a></div>
+          <div class="pub-meta">Journal of Information Systems Engineering and Management · Vol. 10, Issue 45s · May 2025 · Combines NLP and Interpretive Structural Modeling to classify and prioritize urgent messages, tested on 30,000+ multilingual disaster messages.</div>
         </div>
+        <div class="pub-badges"><div class="pub-badge">Scopus</div></div>
       </div>
       <div class="pub-row">
         <div class="pub-num">06</div>
         <div>
-          <div class="pub-title">Inside the $700M Freight Fraud Crisis: How One Analyst Exposed a Hidden Supply Chain Threat</div>
-          <div class="pub-meta">Barchart News · May 2025 · Investigative article based on real-world logistics fraud patterns discovered during dispatch operations.</div>
+          <div class="pub-title">The Influence of AI on Project Management Practices in Logistics Firms</div>
+          <div class="pub-meta">Journal of Management World · April 2025</div>
         </div>
-        <div class="pub-badge">Media</div>
+        <div class="pub-badges"></div>
       </div>
       <div class="pub-row">
         <div class="pub-num">07</div>
         <div>
-          <div class="pub-title">The Influence of AI on Project Management Practices in Logistics Firms</div>
-          <div class="pub-meta">Journal of Management World · April 2025</div>
+          <div class="pub-title">The Role of Human Resource Management in Facilitating Digital Transformation: A Focus on Employee Skills and Organizational Adaptability</div>
+          <div class="pub-meta">International Journal of Research · April 2025 · Sole author</div>
         </div>
+        <div class="pub-badges"></div>
       </div>
       <div class="pub-row">
         <div class="pub-num">08</div>
         <div>
-          <div class="pub-title">The Role of Human Resource Management in Facilitating Digital Transformation: A Focus on Employee Skills and Organizational Adaptability</div>
-          <div class="pub-meta">International Journal of Research · April 2025</div>
-        </div>
-      </div>
-      <div class="pub-row">
-        <div class="pub-num">09</div>
-        <div>
           <div class="pub-title">Crisis Communication in the Age of Artificial Intelligence: Exploring the Ethical Implications of AI-Driven Risk Management</div>
           <div class="pub-meta">Journal of International Crisis and Risk Communication Research · December 2023</div>
         </div>
+        <div class="pub-badges"></div>
       </div>
+
+      <div class="pub-group">Beyond supply chain</div>
+      <div class="pub-row">
+        <div class="pub-num">09</div>
+        <div>
+          <div class="pub-title">Posthuman Citizenship: Rethinking Political Subjectivity in Data-Driven Societies</div>
+          <div class="pub-meta">Journal of Posthumanism · August 2025 · How technology, identity and posthumanist thought intersect.</div>
+        </div>
+        <div class="pub-badges"><div class="pub-badge">Q1</div></div>
+      </div>
+
     </div>
   </div>
 </section>
 
+<!-- ================= 07 SKILLS ================= -->
 <section class="paper-section" id="skills">
   <div class="wrap">
     <div class="section-head">
@@ -534,34 +748,43 @@
     </div>
     <div class="skill-cats reveal">
       <div class="skill-cat">
-        <div class="cat-title">Supply chain & logistics</div>
+        <div class="cat-title">Supply chain &amp; logistics</div>
         <div class="tag-list">
-          <span class="tag">Load planning</span><span class="tag">Dispatch operations</span><span class="tag">Carrier sourcing & onboarding</span><span class="tag">Freight brokerage</span><span class="tag">3PL coordination</span><span class="tag">Capacity planning</span><span class="tag">Peak season planning</span><span class="tag">Procurement</span><span class="tag">Strategic sourcing</span><span class="tag">RFQ & bidding</span><span class="tag">Contract negotiation</span><span class="tag">DOT compliance</span><span class="tag">Freight fraud detection</span><span class="tag">Supply chain risk mgmt.</span>
+          <span class="tag">Load planning</span><span class="tag">Dispatch operations</span><span class="tag">Freight brokerage</span><span class="tag">Carrier sourcing &amp; onboarding</span><span class="tag">Carrier vetting (MC/DOT, insurance)</span><span class="tag">Rate negotiation</span><span class="tag">Capacity &amp; peak planning</span><span class="tag">Track &amp; trace</span><span class="tag">USA–Mexico cross-border</span><span class="tag">Customs documentation</span><span class="tag">Detention &amp; accessorials</span><span class="tag">Carrier settlements &amp; factoring</span><span class="tag">Procurement &amp; sourcing</span><span class="tag">DOT compliance</span><span class="tag">Freight fraud prevention</span><span class="tag">Supply chain risk mgmt.</span>
         </div>
       </div>
       <div class="skill-cat">
-        <div class="cat-title">Data & analytics</div>
+        <div class="cat-title">Data &amp; analytics</div>
         <div class="tag-list">
-          <span class="tag">Excel (Pivot, VLOOKUP, Solver, Macros)</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Demand forecasting</span><span class="tag">KPI reporting</span><span class="tag">Root-cause analysis</span><span class="tag">Linear programming</span><span class="tag">Process automation</span>
+          <span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">Excel (Pivot, VLOOKUP, Solver, Macros)</span><span class="tag">Tableau</span><span class="tag">Lane profitability analysis</span><span class="tag">Carrier OTD scorecards</span><span class="tag">KPI reporting</span><span class="tag">Demand forecasting</span><span class="tag">Linear programming</span><span class="tag">Root-cause analysis</span><span class="tag">Process automation</span>
         </div>
       </div>
       <div class="skill-cat">
-        <div class="cat-title">Systems & professional</div>
+        <div class="cat-title">Systems &amp; project delivery</div>
         <div class="tag-list">
-          <span class="tag">SAP S/4HANA</span><span class="tag">ERP systems</span><span class="tag">TMS</span><span class="tag">WMS</span><span class="tag">Cross-functional coordination</span><span class="tag">Vendor management</span><span class="tag">Team supervision</span><span class="tag">Project management</span><span class="tag">Technical & research writing</span>
+          <span class="tag">SAP S/4HANA</span><span class="tag">TMS</span><span class="tag">WMS</span><span class="tag">Load boards</span><span class="tag">Asana</span><span class="tag">Smartsheet</span><span class="tag">MS Project</span><span class="tag">PMP</span><span class="tag">SOP writing &amp; training</span><span class="tag">Team supervision</span><span class="tag">Cross-functional coordination</span><span class="tag">Research &amp; technical writing</span>
         </div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- ================= FOOTER ================= -->
 <footer>
   <div class="wrap">
+    <div class="foot-cta">
+      <h3>Freight is moving.<br><span>Let's talk.</span></h3>
+      <div class="btn-row">
+        <a class="btn" href="mailto:shreyansh.srini@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://linkedin.com/in/shreyanshsrinivasan" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
     <div class="foot-grid">
       <div class="foot-col">
         <div class="foot-title">Certifications</div>
         <ul>
-          <li><strong>PMP</strong> — Project Management Institute, 2024–2030</li>
+          <li><strong>PMP</strong> — Project Management Institute, valid through 2030</li>
+          <li>Using Generative AI in Supply Chains — LinkedIn Learning</li>
           <li>Google Analytics</li>
           <li>Google Ads (Search)</li>
           <li>AI-Powered Performance Ads, Google</li>
@@ -573,55 +796,42 @@
         <div class="foot-title">Honors</div>
         <ul>
           <li><strong>Top 1%</strong> of graduating MBA class — Alliant International University, 2025</li>
+          <li><strong>Top performer</strong> — BDQ Logistics, trusted with high-value loads and key clients</li>
           <li><strong>Marketer of the Year</strong> — Navrachana University, 2022</li>
         </ul>
       </div>
       <div class="foot-col">
         <div class="foot-title">Reach out</div>
         <ul>
-          <li><strong>Email</strong> — shreyansh.srini@gmail.com</li>
-          <li><strong>Phone</strong> — (619) 675-8577</li>
-          <li><strong>LinkedIn</strong> — /in/shreyanshsrinivasan</li>
-          <li><strong>Based in</strong> — La Mesa, San Diego, CA</li>
+          <li><strong>Email</strong> — <a href="mailto:shreyansh.srini@gmail.com">shreyansh.srini@gmail.com</a></li>
+          <li><strong>Phone</strong> — <a href="tel:+16196758577">(619) 675-8577</a></li>
+          <li><strong>LinkedIn</strong> — <a href="https://linkedin.com/in/shreyanshsrinivasan" target="_blank" rel="noopener">/in/shreyanshsrinivasan</a></li>
+          <li><strong>Based in</strong> — San Diego, CA</li>
         </ul>
       </div>
     </div>
     <div class="foot-bottom">
-      <span>Shreyansh Srinivasan — Supply Chain & Logistics</span>
+      <span>© <span id="yr">2026</span> Shreyansh Srinivasan — Supply Chain &amp; Logistics</span>
       <span>Manifest closed at bottom of page</span>
     </div>
   </div>
 </footer>
 
 <script>
-  const path = document.getElementById('routePath');
-  if (path) {
-    const len = path.getTotalLength();
-    path.style.strokeDasharray = len;
-    path.style.strokeDashoffset = len;
-    const svg = document.getElementById('routeSvg');
-    const io1 = new IntersectionObserver((entries)=>{
-      entries.forEach(e=>{
-        if(e.isIntersecting){
-          path.style.transition = 'stroke-dashoffset 1.6s ease';
-          path.style.strokeDashoffset = 0;
-          io1.disconnect();
-        }
-      });
-    },{threshold:0.3});
-    io1.observe(svg);
-  }
+  document.getElementById('yr').textContent = new Date().getFullYear();
 
-  const reveals = document.querySelectorAll('.reveal');
-  const io2 = new IntersectionObserver((entries)=>{
+  const io = ('IntersectionObserver' in window) ? new IntersectionObserver((entries)=>{
     entries.forEach(e=>{
       if(e.isIntersecting){
         e.target.classList.add('in');
-        io2.unobserve(e.target);
+        io.unobserve(e.target);
       }
     });
-  },{threshold:0.12});
-  reveals.forEach(el=>io2.observe(el));
+  },{threshold:0.15}) : null;
+
+  const targets = document.querySelectorAll('.reveal, #route-line');
+  if (io) { targets.forEach(el=>io.observe(el)); }
+  else { targets.forEach(el=>el.classList.add('in')); }
 </script>
 
 </body>
